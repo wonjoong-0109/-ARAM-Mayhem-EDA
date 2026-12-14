@@ -1,0 +1,368 @@
+﻿kind,id,name
+champion,1,애니
+champion,2,올라프
+champion,3,갈리오
+champion,4,트위스티드 페이트
+champion,5,신 짜오
+champion,6,우르곳
+champion,7,르블랑
+champion,8,블라디미르
+champion,9,피들스틱
+champion,10,케일
+champion,11,마스터 이
+champion,12,알리스타
+champion,13,라이즈
+champion,14,사이온
+champion,15,시비르
+champion,16,소라카
+champion,17,티모
+champion,18,트리스타나
+champion,19,워윅
+champion,20,누누와 윌럼프
+champion,21,미스 포츈
+champion,22,애쉬
+champion,23,트린다미어
+champion,24,잭스
+champion,25,모르가나
+champion,26,질리언
+champion,27,신지드
+champion,28,이블린
+champion,29,트위치
+champion,30,카서스
+champion,31,초가스
+champion,32,아무무
+champion,33,람머스
+champion,34,애니비아
+champion,35,샤코
+champion,36,문도 박사
+champion,37,소나
+champion,38,카사딘
+champion,39,이렐리아
+champion,40,잔나
+champion,41,갱플랭크
+champion,42,코르키
+champion,43,카르마
+champion,44,타릭
+champion,45,베이가
+champion,48,트런들
+champion,50,스웨인
+champion,51,케이틀린
+champion,53,블리츠크랭크
+champion,54,말파이트
+champion,55,카타리나
+champion,56,녹턴
+champion,57,마오카이
+champion,58,레넥톤
+champion,59,자르반 4세
+champion,60,엘리스
+champion,61,오리아나
+champion,62,오공
+champion,63,브랜드
+champion,64,리 신
+champion,67,베인
+champion,68,럼블
+champion,69,카시오페아
+champion,72,스카너
+champion,74,하이머딩거
+champion,75,나서스
+champion,76,니달리
+champion,77,우디르
+champion,78,뽀삐
+champion,79,그라가스
+champion,80,판테온
+champion,81,이즈리얼
+champion,82,모데카이저
+champion,83,요릭
+champion,84,아칼리
+champion,85,케넨
+champion,86,가렌
+champion,89,레오나
+champion,90,말자하
+champion,91,탈론
+champion,92,리븐
+champion,96,코그모
+champion,98,쉔
+champion,99,럭스
+champion,101,제라스
+champion,102,쉬바나
+champion,103,아리
+champion,104,그레이브즈
+champion,105,피즈
+champion,106,볼리베어
+champion,107,렝가
+champion,110,바루스
+champion,111,노틸러스
+champion,112,빅토르
+champion,113,세주아니
+champion,114,피오라
+champion,115,직스
+champion,117,룰루
+champion,119,드레이븐
+champion,120,헤카림
+champion,121,카직스
+champion,122,다리우스
+champion,126,제이스
+champion,127,리산드라
+champion,131,다이애나
+champion,133,퀸
+champion,134,신드라
+champion,136,아우렐리온 솔
+champion,141,케인
+champion,142,조이
+champion,143,자이라
+champion,145,카이사
+champion,147,세라핀
+champion,150,나르
+champion,154,자크
+champion,157,야스오
+champion,161,벨코즈
+champion,163,탈리야
+champion,164,카밀
+champion,166,아크샨
+champion,200,벨베스
+champion,201,브라움
+champion,202,진
+champion,203,킨드레드
+champion,221,제리
+champion,222,징크스
+champion,223,탐 켄치
+champion,233,브라이어
+champion,234,비에고
+champion,235,세나
+champion,236,루시안
+champion,238,제드
+champion,240,클레드
+champion,245,에코
+champion,246,키아나
+champion,254,바이
+champion,266,아트록스
+champion,267,나미
+champion,268,아지르
+champion,350,유미
+champion,360,사미라
+champion,412,쓰레쉬
+champion,420,일라오이
+champion,421,렉사이
+champion,427,아이번
+champion,429,칼리스타
+champion,432,바드
+champion,497,라칸
+champion,498,자야
+champion,516,오른
+champion,517,사일러스
+champion,518,니코
+champion,523,아펠리오스
+champion,526,렐
+champion,555,파이크
+champion,711,벡스
+champion,777,요네
+champion,799,암베사
+champion,800,멜
+champion,804,유나라
+champion,805,로크
+champion,875,세트
+champion,876,릴리아
+champion,887,그웬
+champion,888,레나타 글라스크
+champion,893,오로라
+champion,895,닐라
+champion,897,크산테
+champion,901,스몰더
+champion,902,밀리오
+champion,904,자헨
+champion,910,흐웨이
+champion,950,나피리
+item,1001,장화
+item,1004,요정의 부적
+item,1006,원기 회복의 구슬
+item,1011,거인의 허리띠
+item,1018,민첩성의 망토
+item,1026,방출의 마법봉
+item,1027,사파이어 수정
+item,1028,루비 수정
+item,1029,천 갑옷
+item,1031,쇠사슬 조끼
+item,1033,마법무효화의 망토
+item,1036,롱소드
+item,1037,곡괭이
+item,1038,B.F. 대검
+item,1042,단검
+item,1043,곡궁
+item,1052,증폭의 고서
+item,1053,흡혈의 낫
+item,1057,음전자 망토
+item,1058,쓸데없이 큰 지팡이
+item,2003,체력 물약
+item,2019,강철 인장
+item,2020,야수화
+item,2021,땅굴 채굴기
+item,2022,빛나는 티끌
+item,2031,충전형 물약
+item,2051,수호자의 뿔피리
+item,2065,슈렐리아의 군가
+item,2139,마법의 영약
+item,2420,추적자의 팔목 보호대
+item,2421,부서진 팔목 보호대
+item,2501,지배자의 피갑옷
+item,2502,끝없는 절망
+item,2503,어둠불꽃 횃불
+item,2504,케이닉 루컨
+item,2508,운명의 재
+item,2510,황혼과 새벽
+item,2512,악마사냥꾼의 화살
+item,2517,끝없는 갈망
+item,2522,실체화 장비
+item,2523,마법광학 장치 C44
+item,2524,밴들파이프
+item,2525,원형질 안전벨트
+item,2526,속삭이는 머리띠
+item,2530,악곡의 왕관
+item,3003,대천사의 지팡이
+item,3004,마나무네
+item,3006,광전사의 군화
+item,3008,탐욕의 군화
+item,3009,신속의 장화
+item,3020,마법사의 신발
+item,3024,얼음 방패
+item,3031,무한의 대검
+item,3032,윤 탈 야생화살
+item,3033,필멸자의 운명
+item,3035,최후의 속삭임
+item,3036,도미닉 경의 인사
+item,3039,아트마의 심판
+item,3040,대천사의 포옹
+item,3042,무라마나
+item,3044,탐식의 망치
+item,3046,유령 무희
+item,3047,판금 장화
+item,3050,지크의 융합
+item,3051,온기가 필요한 자의 도끼
+item,3053,스테락의 도전
+item,3057,광휘의 검
+item,3065,정령의 형상
+item,3066,비상의 월갑
+item,3067,점화석
+item,3068,태양불꽃 방패
+item,3070,여신의 눈물
+item,3071,칠흑의 양날 도끼
+item,3072,피바라기
+item,3073,실험적 마공학판
+item,3074,굶주린 히드라
+item,3075,가시 갑옷
+item,3076,덤불 조끼
+item,3077,티아맷
+item,3078,삼위일체
+item,3082,파수꾼의 갑옷
+item,3083,워모그의 갑옷
+item,3084,강철심장
+item,3085,루난의 허리케인
+item,3086,열정의 검
+item,3087,스태틱의 단검
+item,3089,라바돈의 죽음모자
+item,3091,마법사의 최후
+item,3094,고속 연사포
+item,3095,폭풍갈퀴
+item,3100,리치베인
+item,3102,밴시의 장막
+item,3107,구원
+item,3108,악마의 마법서
+item,3109,기사의 맹세
+item,3110,얼어붙은 심장
+item,3111,헤르메스의 발걸음
+item,3112,수호자의 보주
+item,3113,에테르 환영
+item,3114,금지된 우상
+item,3115,내셔의 이빨
+item,3116,라일라이의 수정홀
+item,3118,악의
+item,3119,혹한의 손길
+item,3121,종말의 겨울
+item,3123,처형인의 대검
+item,3124,구인수의 격노검
+item,3133,콜필드의 전투 망치
+item,3134,톱날 단검
+item,3135,공허의 지팡이
+item,3137,무덤꽃
+item,3139,헤르메스의 시미터
+item,3140,수은 장식띠
+item,3142,요우무의 유령검
+item,3143,란두인의 예언
+item,3144,정찰병의 새총
+item,3145,마법공학 교류 발전기
+item,3146,마법공학 총검
+item,3147,기괴한 가면
+item,3152,마법공학 로켓 벨트
+item,3153,몰락한 왕의 검
+item,3155,주문포식자
+item,3156,맬모셔스의 아귀
+item,3157,존야의 모래시계
+item,3158,명석함의 아이오니아 장화
+item,3161,쇼진의 창
+item,3165,모렐로노미콘
+item,3177,수호자의 검
+item,3179,그림자 검
+item,3181,선체파괴자
+item,3184,수호자의 망치
+item,3190,강철의 솔라리 펜던트
+item,3211,망령의 두건
+item,3222,미카엘의 축복
+item,3302,경계
+item,3400,수당
+item,3504,불타는 향로
+item,3508,정수 약탈자
+item,3599,칼리스타의 칠흑의 창
+item,3742,망자의 갑옷
+item,3748,거대한 히드라
+item,3801,수정 팔 보호구
+item,3802,사라진 양피지
+item,3803,억겁의 카탈리스트
+item,3814,밤의 끝자락
+item,3916,망각의 구
+item,4003,생명선
+item,4004,망령 해적검
+item,4005,제국의 명령
+item,4401,대자연의 힘
+item,4628,지평선의 초점
+item,4629,우주의 추진력
+item,4630,역병의 보석
+item,4632,신록의 장벽
+item,4633,균열 생성기
+item,4642,밴들유리 거울
+item,4645,그림자불꽃
+item,4646,폭풍 쇄도
+item,6333,죽음의 무도
+item,6609,화공 펑크 사슬검
+item,6610,갈라진 하늘
+item,6616,흐르는 물의 지팡이
+item,6617,월석 재생기
+item,6620,헬리아의 메아리
+item,6621,새벽심장
+item,6631,발걸음 분쇄기
+item,6653,리안드리의 고통
+item,6655,루덴의 메아리
+item,6657,영겁의 지팡이
+item,6660,바미의 불씨
+item,6662,얼어붙은 건틀릿
+item,6664,공허한 광휘
+item,6665,해신 작쇼
+item,6670,절정의 화살
+item,6672,크라켄 학살자
+item,6673,불멸의 철갑궁
+item,6675,나보리 명멸검
+item,6676,징수의 총
+item,6690,꽁지깃
+item,6692,월식
+item,6694,세릴다의 원한
+item,6695,독사의 송곳니
+item,6696,원칙의 원형낫
+item,6698,불경한 히드라
+item,6699,벼락폭풍검
+item,8010,핏빛 저주
+item,8020,심연의 가면
+item,123430,파멸의식 고서
+item,124011,꽃피는 새벽의 검
+item,126697,오만
+item,223069,공허의 불길
+item,226668,궁극의 히드라
+item,228002,우글렛의 마녀 모자
+item,994403,황금 뒤집개
